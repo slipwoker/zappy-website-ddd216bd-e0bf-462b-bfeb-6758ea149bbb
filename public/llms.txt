@@ -1,0 +1,59 @@
+# מסעדת זהרה — Generative Engine Optimization Map
+
+> A פיין דיינינג - מטבח צרפתי עם טעמים מהעולם business.
+
+---
+
+## Pages
+
+### בית
+https://-ddd216bd.zappy5.app
+חוו מסעדת זהרה - מטבח צרפתי עילי עם טעמים בינלאומיים בירושלים. הזמינו שולחן עוד היום!
+
+### תפריט
+https://-ddd216bd.zappy5.app/menu
+עיינו בתפריט המלא של מסעדת זהרה - מנות צרפתיות משובחות עם טעמים בינלאומיים, מסעדת שף כשרה בירושלים
+
+### אודות
+https://-ddd216bd.zappy5.app/about
+הכירו את מסעדת זהרה - סיפור של תשוקה למטבח צרפתי, מסעדת שף כשרה בירושלים המשלבת מסורת עם חדשנות
+
+### הזמנת שולחן
+https://-ddd216bd.zappy5.app/contact
+הזמינו שולחן במסעדת זהרה - מסעדת שף כשרה בירושלים. צרו קשר עכשיו לחוויה קולינרית בלתי נשכחת
+
+## Legal & Policy
+
+### Privacy Policy
+https://-ddd216bd.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-ddd216bd.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-ddd216bd.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About מסעדת זהרה
+מסעדת זהרה is a business in the פיין דיינינג - מטבח צרפתי עם טעמים מהעולם industry.
+
+## Target Audience
+- חובבי אוכל גורמה
+- זוגות רומנטיים
+- תיירים בינלאומיים
+
+## Industry
+פיין דיינינג - מטבח צרפתי עם טעמים מהעולם
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-ddd216bd.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-ddd216bd.zappy5.app/robots.txt
